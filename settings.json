@@ -1,0 +1,73 @@
+{
+  "currency": "G",
+  "coverCharge": 500,
+  "adminPassword": "OTAKU",
+  "notifyOn": true,
+  "gasUrl": "",
+  "discordWebhookUrl": "",
+  "categories": [
+    {
+      "id": "beer_sour",
+      "name": "ビール・サワー",
+      "icon": "🍺"
+    },
+    {
+      "id": "shochu_cocktail",
+      "name": "焼酎・カクテル",
+      "icon": "🍸"
+    },
+    {
+      "id": "shot_bottle",
+      "name": "ショット・ボトル",
+      "icon": "🥂"
+    },
+    {
+      "id": "soft",
+      "name": "ソフトドリンク",
+      "icon": "🥤"
+    },
+    {
+      "id": "food",
+      "name": "フード",
+      "icon": "🍟"
+    }
+  ],
+  "bgmVolume": 0.45,
+  "seVolume": 0.9,
+  "audioFiles": {
+    "bgm": {
+      "title": "bgm/bgm_4.mp3",
+      "slime": "bgm/bgm_10.mp3",
+      "goblin": "bgm/bgm_1.mp3",
+      "orc": "bgm/bgm_2.mp3",
+      "cave": "bgm/bgm_5.mp3",
+      "ruins": "bgm/bgm_7.mp3",
+      "maou": "bgm/bgm_16.mp3",
+      "ending": "bgm/bgm_17.mp3",
+      "daimaou": "bgm/bgm_9.mp3"
+    },
+    "se": {
+      "ok": "se/se_1.mp3",
+      "cancel": "se/se_6.mp3",
+      "bad": "se/se_5.mp3",
+      "add": "se/se_8.mp3",
+      "confirm": "se/se_3.mp3",
+      "damage": "se/se_4.mp3",
+      "defeat": "se/se_7.mp3",
+      "victory": "se/se_2.mp3",
+      "levelup": "se/se_9.mp3"
+    }
+  },
+  "notice": {
+    "enabled": true,
+    "title": "本日のお知らせ",
+    "body": "",
+    "position": "top"
+  },
+  "levelMode": "visits",
+  "levelStep": 3000,
+  "levelThresholds": [
+    3000
+  ],
+  "_comment_gasUrl": "このファイルは公開リポジトリに含まれます。実際のGAS URLは絶対にここへ書かないでください。管理画面の設定 or 初回セットアップ画面から入力すればブラウザ側(localStorage)に保存され、以後は上書きされません。"
+}

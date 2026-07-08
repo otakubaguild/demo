@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+  <meta name="theme-color" content="#050505">
+  <title>管理画面</title>
+  <link rel="stylesheet" href="main.css?v=5.46-btnwrapfix">
+  <link rel="stylesheet" href="admin.css?v=5.47-license">
+</head>
+<body>
+  <div class="admin-bg"></div>
+  <div class="app-brand-label" style="position:fixed;right:8px;bottom:calc(6px + env(safe-area-inset-bottom));z-index:9999;font-size:9px;letter-spacing:1px;color:rgba(255,246,223,.35);pointer-events:none;font-family:monospace;text-shadow:1px 1px 0 rgba(0,0,0,.6)">PLAY_ORDER</div>
+  <div id="adminAuthFx"><div class="admin-auth-text">⚡ 管理者権限、発動——</div></div>
+  <section id="adminLogin" class="login-wrap">
+    <div class="panel login-card">
+      <h1>🔐 管理者ログイン</h1>
+      <p class="tiny">パスワードを入力してください</p>
+      <input id="adminPass" type="password" placeholder="パスワード">
+      <button class="btn gold mt" id="adminLoginBtn">ログイン</button>
+      <div id="loginError" class="redtxt mt"></div>
+      <button class="btn small mt" id="adminBackToIndex">一般画面へ戻る</button>
+    </div>
+  </section>
+  <main id="adminApp" class="admin-app hidden">
+    <header class="admin-head">
+      <h1 id="adminHeadTitle">管理室</h1>
+      <span id="bizStatusBadge" class="biz-badge">🔴 準備中</span>
+      <button class="btn small" id="adminHeaderToIndex">一般画面</button>
+      <button class="btn red small" id="logoutBtn">ログアウト</button>
+    </header>
+    <nav class="admin-modebar" id="adminModeBar"></nav>
+    <nav class="admin-tabs" id="adminTabs"></nav>
+    <section class="panel admin-content" id="adminContent"></section>
+    <div id="toast" class="toast"></div>
+  </main>
+  <script src="theme.js?v=5.41-8bitfull"></script>
+  <script src="utils.js?v=5.41-8bitfull"></script>
+  <script src="license-config.js?v=1.0"></script>
+  <script src="license.js?v=1.0"></script>
+  <script src="storage.js?v=5.41-8bitfull"></script>
+  <script src="discord.js?v=1.0"></script>
+  <script src="admin.js?v=5.55-billfix"></script>
+</body>
+</html>
